@@ -403,7 +403,7 @@ nvidia-cusparse-cu12==12.5.10.65
 nvidia-cusparselt-cu13==0.8.1
 nvidia-libnvcomp-cu13==5.2.0.13
 nvidia-ml-py==13.615.71
-nvidia-nccl-cu12==2.32.6
+nvidia-nccl-cu12==2.32.7
 nvidia-nccl-cu13==2.30.7
 nvidia-nvimgcodec-cu13==0.8.0.22
 nvidia-nvjitlink==13.5.37
