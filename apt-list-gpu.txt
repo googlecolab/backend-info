@@ -4,7 +4,6 @@
 # staging or production container, but rather the state as of the most recent
 # submitted CL where extract_colabx_testing_tarballs.sh was run.
 Listing...
-7zip/noble,now 23.01+dfsg-11 amd64 [installed,automatic]
 adduser/noble,now 3.137ubuntu1 all [installed,automatic]
 adwaita-icon-theme/noble,now 46.0-1 all [installed,automatic]
 apt-utils/noble-updates,noble-security,now 2.8.4ubuntu0.1 amd64 [installed]
@@ -893,7 +892,6 @@ openssh-client/noble-updates,noble-security,now 1:9.6p1-3ubuntu13.20 amd64 [inst
 openssh-server/noble-updates,noble-security,now 1:9.6p1-3ubuntu13.20 amd64 [installed]
 openssh-sftp-server/noble-updates,noble-security,now 1:9.6p1-3ubuntu13.20 amd64 [installed,automatic]
 openssl/noble-updates,noble-security,now 3.0.13-0ubuntu3.18 amd64 [installed,automatic]
-p7zip-full/noble,now 16.02+transitional.1 all [installed]
 packagekit/noble-updates,noble-security,now 1.2.8-2ubuntu1.5 amd64 [installed,automatic]
 pandoc-data/noble,now 3.1.3-1 all [installed,automatic]
 pandoc/noble,now 3.1.3+ds-2 amd64 [installed,automatic]
