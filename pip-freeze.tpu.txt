@@ -297,7 +297,7 @@ treescope==0.1.11
 truststore==0.10.5
 typer==0.29.3
 types-pytz==2026.6.0.20261202
-types-setuptools==84.2.0.20261122
+types-setuptools==84.2.0.20261204
 typing-inspection==0.4.5
 typing_extensions==4.16.0
 tzdata==2026.6
