@@ -232,7 +232,7 @@ referencing==0.37.0
 regex==2026.12.2
 requests==2.34.2
 requests-oauthlib==2.0.0
-requirements-parser==0.9.0
+requirements-parser==0.13.1
 rfc3339-validator==0.1.4
 rfc3986-validator==0.1.1
 rfc3987-syntax==1.1.0
@@ -246,7 +246,7 @@ scipy==1.16.3
 seaborn==0.13.2
 Send2Trash==2.2.0
 sentencepiece==0.2.3
-setuptools==80.10.2
+setuptools==84.2.1
 shellingham==1.5.4
 simple-parsing==0.1.9
 simplejson==4.3.0
@@ -297,7 +297,6 @@ treescope==0.1.11
 truststore==0.10.5
 typer==0.29.3
 types-pytz==2026.6.0.20261202
-types-setuptools==84.2.0.20261204
 typing-inspection==0.4.5
 typing_extensions==4.16.0
 tzdata==2026.6
